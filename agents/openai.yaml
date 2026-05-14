@@ -1,0 +1,7 @@
+interface:
+  display_name: "Export Customer Development"
+  short_description: "Export research, content, lead sourcing, quote/sample, and CRM workflow"
+  default_prompt: "Use $export-customer-development to research product capability and manufacturing processes, map industry landscapes and competitors, discover blog/LinkedIn topics and angles, plan SEO/GEO content, select export markets, source qualified overseas leads, analyze customer fit and commercial value, identify buying triggers and account entry angles, find contacts, write LinkedIn/email outreach, qualify inquiries, plan quotations and samples, manage negotiation/conversion, apply pipeline action rules, run quality checks, and maintain a CRM pipeline. For lightweight execution, read task-router.md first and load only the needed files."
+
+policy:
+  allow_implicit_invocation: true
